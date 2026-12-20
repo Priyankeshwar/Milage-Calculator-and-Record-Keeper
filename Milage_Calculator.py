@@ -4,7 +4,7 @@ from openpyxl import Workbook, load_workbook
 FILE_NAME = "bike_mileage.xlsx"
 
 def calculate_mileage():
-    price_of_petrol = 105
+    price_of_petrol = 105  # Default
     one_rupee = 1 / price_of_petrol
 
     date_of_refuel = input("Enter the date of refuel (DD-MM-YYYY): ")
